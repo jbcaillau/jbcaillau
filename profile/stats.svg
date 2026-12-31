@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Jean-Baptiste Caillau&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits  : 3422, Total PRs: 572, Total Issues: 459, Contributed to (last year): 53</desc>
+        <desc id="descId">Total Stars Earned: 3, Total Commits  : 3422, Total PRs: 573, Total Issues: 459, Contributed to (last year): 53</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 88.79758353359641;
+        stroke-dashoffset: 88.79727218611829;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >572</text>
+      >573</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
